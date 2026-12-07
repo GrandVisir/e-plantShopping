@@ -241,3 +241,36 @@
     margin-top: 40px;
   }
   
+  /* Disabled Add to Cart button */
+.product-button:disabled,
+.product-button:disabled:hover {
+    background-color: #9e9e9e;
+    color: #ffffff;
+    cursor: not-allowed;
+}
+
+/* Shopping cart icon */
+.navbar .cart {
+    position: relative;
+    display: inline-block;
+}
+
+/* Shopping cart quantity counter */
+.navbar .cart-count {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: #333333;
+    color: #ffffff;
+    border-radius: 50%;
+    min-width: 24px;
+    height: 24px;
+    padding: 2px;
+    font-size: 14px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+}
+  
